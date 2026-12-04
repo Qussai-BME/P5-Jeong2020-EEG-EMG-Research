@@ -1,0 +1,28 @@
+{
+  "title": "P5 analysis software and reproducibility tools",
+  "upload_type": "software",
+  "description": "Version 1.0.1. Source code and pinned environment for the companion P5 manuscript. Requires a separate derived-data archive; no raw recordings or derived data are included. Reproduction scope is stated in README.md.",
+  "creators": [
+    {
+      "name": "Adlbi, Qussai",
+      "affiliation": "Al-Andalus University for Medical Sciences; P\u00e1zm\u00e1ny P\u00e9ter Catholic University",
+      "orcid": "0009-0000-7667-1992"
+    }
+  ],
+  "keywords": [
+    "EEG",
+    "EMG",
+    "motor imagery",
+    "cross-subject validation",
+    "reproducibility"
+  ],
+  "license": "Apache-2.0",
+  "version": "1.0.1",
+  "related_identifiers": [
+    {
+      "identifier": "10.82901/nemar.nm000311",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
