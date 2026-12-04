@@ -1,12 +1,21 @@
 cff-version: 1.2.0
-message: "Please cite the associated manuscript and this software archive."
-title: "P5 analysis software and reproducibility tools"
+message: "If you use this software, cite this software record and the companion P5 derived-data record; cite Jeong et al. and the upstream NEMAR resource for the source data."
+title: "P5 EEG–EMG analysis software and reproducibility tools"
 type: software
 version: 1.0.1
 date-released: 2026-12-03
+doi: 10.5281/zenodo.24834683
+url: https://doi.org/10.5281/zenodo.24834683
+repository-code: https://github.com/Qussai-BME/P5-Jeong2020-EEG-EMG-Research
 license: Apache-2.0
 authors:
   - family-names: Adlbi
     given-names: Qussai
-    orcid: "https://orcid.org/0009-0000-7667-1992"
-keywords: [EEG, EMG, motor imagery, cross-subject validation, reproducibility]
+    orcid: https://orcid.org/0009-0000-7667-1992
+keywords:
+  - EEG
+  - EMG
+  - motor imagery
+  - EEG–EMG fusion
+  - cross-subject validation
+  - reproducibility
