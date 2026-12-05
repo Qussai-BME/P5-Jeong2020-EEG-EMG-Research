@@ -8,6 +8,32 @@
 
 </div>
 
+
+## Part of the Human Motor Intelligence (HMI) Research Programme
+
+This research repository is part of the **Human Motor Intelligence (HMI)** programme, a coordinated research initiative focused on **Cross-Subject Biosignal Decoding, Generalization, and Reliable Intent-to-Action Systems**.
+
+HMI brings together six independent research studies (P1–P6), organized into three complementary research tracks:
+
+| Research Track | Focus | Studies |
+|---|---|---|
+| **Track I — sEMG-Based Motor Decoding** | Surface electromyography (sEMG), motor representation, and cross-subject decoding | P1–P3 |
+| **Track II — EEG and Multimodal Biosignal Decoding** | EEG-based decoding, multimodal biosignal analysis, and generalization across subjects | P4–P5 |
+| **Track III — Reliable Intent-to-Action Systems** | Reliability-oriented approaches connecting decoded intent with dependable action-level systems | P6 |
+
+### Programme Resources
+
+- **Programme Repository:** [Human Motor Intelligence — HMI](https://github.com/Qussai-BME/Human-Motor-Intelligence-Programme-)
+- **Programme DOI:** [10.5281/zenodo.24850757](https://doi.org/10.5281/zenodo.24850757)
+- **Programme Scope:** Cross-subject biosignal decoding, generalization, research reproducibility, and reliable intent-to-action systems.
+
+### Research Structure and Independence
+
+HMI provides a unified programme-level structure for research organization, study indexing, evidence governance, and cross-study scientific context. However, **P1–P6 remain independent research studies**, each retaining its own repository, methodology, datasets and data provenance, experimental protocols, implementation, results, publications, and study-specific persistent identifiers.
+
+Programme membership does not imply shared datasets, merged implementations, identical experimental protocols, or interchangeable results. Each study's scientific claims and reproducibility boundaries are defined by its own documented evidence.
+
+For the programme-wide research structure, study registry, and documentation, visit the [official HMI repository](https://github.com/Qussai-BME/Human-Motor-Intelligence-Programme-).
 P5 evaluates four fixed EEG, EMG, and fusion pipelines for **eleven-class upper-limb motor imagery** using the public Jeong2020 dataset. The evaluation uses strict leave-one-subject-out (LOSO) validation: no data from the held-out participant are used for scaling, classifier fitting, feature selection, calibration, or model selection. The analysis is deliberately narrow and transparent: handcrafted signal features, shrinkage LDA, participant-level inference, chance-referenced interpretation, multiplicity correction, and release of the feature caches and predictions needed to reproduce the declared modelling stage.
 
 The study asks whether simple, fixed EEG–EMG fusion rules improve cross-subject decoding over EEG-only or EMG-only baselines in this particular eleven-class motor-imagery setting. Its conclusions are restricted to the tested representations, classifiers, dataset, and offline protocol; they are not a general verdict on multimodal fusion.
